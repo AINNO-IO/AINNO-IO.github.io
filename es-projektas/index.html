@@ -16,18 +16,8 @@ en_url: /en/
 <!-- Privalomi ženklai (ES emblema su teiginiu ir „Naujos kartos Lietuva“ logotipas) – puslapio viršuje, šviesiame fone -->
 <section aria-label="Finansavimo ženklai" style="background: #ffffff">
 <div style="max-width: 1160px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 24px 40px">
-{%- assign eu_logo = site.static_files | where: "path", "/img/es/finansuoja-es-nextgenerationeu.png" | size -%}
-{%- assign nkl_logo = site.static_files | where: "path", "/img/es/naujos-kartos-lietuva.png" | size -%}
-{%- if eu_logo > 0 %}
-<img src="{{ '/img/es/finansuoja-es-nextgenerationeu.png' | relative_url }}" alt="Europos Sąjungos emblema. Finansuoja Europos Sąjunga – NextGenerationEU" style="height: 64px; width: auto; display: block">
-{%- else %}
-<span style="color: #003399; font-weight: 700; font-size: 18px">Finansuoja Europos Sąjunga – NextGenerationEU</span>
-{%- endif %}
-{%- if nkl_logo > 0 %}
-<img src="{{ '/img/es/naujos-kartos-lietuva.png' | relative_url }}" alt="„Naujos kartos Lietuva“ logotipas" style="height: 64px; width: auto; display: block">
-{%- else %}
-<span style="color: #003399; font-weight: 700; font-size: 18px">„Naujos kartos Lietuva“</span>
-{%- endif %}
+<img src="{{ '/img/es/finansuoja-es-nextgenerationeu.webp' | relative_url }}" alt="Europos Sąjungos emblema. Finansuoja Europos Sąjunga – NextGenerationEU" width="245" height="64" style="height: 64px; width: auto; display: block">
+<img src="{{ '/img/es/naujos-kartos-lietuva.webp' | relative_url }}" alt="„Naujos kartos Lietuva“ logotipas" width="180" height="64" style="height: 64px; width: auto; display: block">
 </div>
 </section>
 
