@@ -12,6 +12,7 @@ Built with Jekyll and hosted on GitHub Pages.
 |---|---|
 | `/` · `/en/` | `index.html` · `en/index.html` |
 | `/nuasmeninimas/` · `/en/anonymisation/` | `nuasmeninimas/index.html` · `en/anonymisation/index.html` (document PII masking product page) |
+| `/pdf-i-word/` | `pdf-i-word/index.html` (PDF to Word converter product page, LT only) |
 | `/privacy/` · `/en/privacy/` | `privacy/index.html` · `en/privacy/index.html` (text in `_data/privacy_policy.yml` / `privacy_policy_en.yml`) |
 | `/es-projektas/` | `es-projektas/index.html` (EU project 02-136-K-0026 visibility page, LT only; linked from the footer – keep until the project ends, 2027-11-30) |
 | `/contact/` · `/blog/` | redirects to the homepage |

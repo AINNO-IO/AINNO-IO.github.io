@@ -1,0 +1,381 @@
+---
+layout: landing
+lang: lt
+title: PDF į Word
+full_title: "PDF į Word: saugus dokumentų konvertavimas – AINNO"
+description: "Paverskite PDF ir skenuotus dokumentus redaguojamais Word failais per kelias sekundes. Programa veikia jūsų kompiuteryje ar vietiniame tinkle, be interneto."
+lt_url: /pdf-i-word/
+keywords: "PDF į Word, PDF konvertavimas į Word, pdf to word, skenuoto dokumento konvertavimas, teksto atpažinimas, OCR lietuvių kalba, PDF redagavimas, AINNO"
+og_image_alt: "PDF dokumentas ir pagal jį atkurtas redaguojamas Word failas"
+header:
+  og_image: /img/pdf-i-word/og-lt.jpg
+---
+<style>
+:root{
+  --bg:#0c0a1a; --bg-alt:#110e22; --surface:#151228; --line:#2b2647; --line-strong:#4a3d8a;
+  --outline:#5d5488; --text:#f1eefc; --muted:#aaa4c4; --accent:#b794ff; --primary:#7b10ff;
+  --hero:radial-gradient(900px 520px at 85% 0%, #2a1466 0%, #0c0a1a 70%);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,video{max-width:100%;height:auto;display:block}
+.wrap{max-width:1160px;margin:0 auto;padding:88px 24px}
+.alt{background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 12px;color:var(--accent);font-size:14px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;font-weight:700;margin:0}
+h1{font-size:clamp(40px,5.8vw,76px);line-height:1.02;letter-spacing:-.025em}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.12;letter-spacing:-.015em;max-width:760px}
+h3{font-size:21px;line-height:1.25}
+.hl{color:var(--accent)}
+.lead{margin:28px 0 0;max-width:640px;font-size:19px;color:var(--muted)}
+.muted{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:600;border-radius:999px;padding:16px 28px;font-size:16px;cursor:pointer;font-family:inherit;border:0}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 10px 30px -10px rgba(123,16,255,.8)}
+.btn-primary:hover{background:#8a2bff}
+.btn-outline{border:1px solid var(--outline);color:var(--text);padding:15px 26px;background:transparent}
+.badge{display:inline-flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line-strong);color:var(--text);font-size:14px;font-weight:600;padding:8px 16px;border-radius:999px}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px}
+.split{display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.split>*{flex:1 1 380px;min-width:0}
+.split.rev{flex-direction:row-reverse}
+.checks{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+.checks li{display:flex;gap:12px;color:var(--muted)}
+.checks li::before{content:"";flex:0 0 20px;height:20px;margin-top:3px;border-radius:50%;background:rgba(183,148,255,.15) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%23b794ff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+.checks b{color:var(--text);font-weight:600}
+/* header */
+header{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50;background:rgba(12,10,26,.88);backdrop-filter:blur(10px)}
+header .in{max-width:1160px;margin:0 auto;padding:18px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+header nav{display:flex;flex-wrap:wrap;align-items:center;gap:28px}
+header nav a.l{color:var(--text);text-decoration:none;font-size:15px;padding:12px 0}
+.lang{display:flex;align-items:center;gap:8px;font-size:14px}
+.lang b{color:var(--accent)} .lang span,.lang a{color:var(--muted);text-decoration:none}
+header .btn{padding:12px 22px;font-size:15px}
+@media (max-width:760px){header nav a.l{display:none}}
+/* hero */
+.hero{background:var(--hero)}
+.hero .wrap{padding:96px 24px 72px}
+.ctas{margin-top:32px;display:flex;flex-wrap:wrap;gap:16px}
+.hero-img{margin-top:56px}
+.shot.hero-img{display:block}
+/* media frame (matches the dark browser frame used in the images) */
+.frame{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 40px 90px -24px rgba(0,0,0,.75),0 0 80px -20px rgba(123,16,255,.35)}
+.frame .bar{height:36px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:7px;padding:0 14px}
+.frame .bar span{width:11px;height:11px;border-radius:50%;background:var(--line)}
+.frame .bar em{margin-left:16px;font-style:normal;font-size:12px;color:var(--muted);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:2px 12px}
+.frame video{width:100%;height:auto;background:#fff}
+/* features */
+.grid{display:flex;flex-wrap:wrap;gap:24px;margin-top:48px}
+.feat{flex:1 1 250px;padding:32px}
+.feat svg{width:40px;height:40px}
+.feat h3{margin:18px 0 8px}
+.feat p{margin:0;color:var(--muted);font-size:15px}
+.feat.hot{background:var(--primary);border-color:var(--primary)}
+.feat.hot p{color:#fff} .feat.hot svg *{stroke:#fff}
+/* steps */
+.steps{list-style:none;margin:48px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:24px}
+.steps li{flex:1 1 300px;padding:32px}
+.steps .n{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:44px;color:var(--accent);line-height:1}
+.steps h3{margin:14px 0 8px}
+.steps p{margin:0;color:var(--muted);font-size:15px}
+.steps li.hot{background:var(--primary);border-color:var(--primary)} .steps li.hot .n,.steps li.hot p{color:#fff}
+/* faq */
+.faq{margin-top:40px;display:flex;flex-direction:column;gap:14px;max-width:860px}
+details{padding:22px 26px}
+summary{cursor:pointer;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--accent);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:14px 0 0;color:var(--muted)}
+/* demo form */
+form{padding:32px;display:flex;flex-direction:column;gap:18px}
+.row{display:flex;flex-wrap:wrap;gap:18px}
+.row>div{flex:1 1 200px;display:flex;flex-direction:column;gap:6px}
+label{font-size:14px;color:var(--muted)}
+input,textarea,select{background:var(--bg);border:1px solid var(--outline);border-radius:10px;color:var(--text);font:inherit;padding:12px 14px;min-height:46px;width:100%}
+textarea{resize:vertical}
+select[data-phone-cc]{width:auto}
+.sent{display:none;padding:14px 16px;border-radius:12px;background:rgba(52,211,153,.12);border:1px solid rgba(52,211,153,.4);color:#c8f7e3;font-size:14px}
+/* labels over screenshots: HTML, not baked into the images */
+.shot{position:relative;display:block}
+.lbl{position:absolute;left:var(--x);top:var(--y);z-index:2;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;
+  background:var(--surface);border:1px solid var(--line-strong);border-radius:999px;color:var(--text);font-weight:600;
+  font-size:clamp(11px,1.05vw,15px);padding:.45em 1.1em;box-shadow:0 12px 30px -10px rgba(0,0,0,.7)}
+.lbl i{width:.55em;height:.55em;border-radius:50%;display:inline-block}
+.lbl .y{background:#facc15}.lbl .p{background:#b794ff}.lbl .g{background:#34d399}
+.lbl.r{left:auto;right:var(--r)}
+.only-m{display:none}
+@media (max-width:767px){.lbl.only-d{display:none}.lbl.only-m{display:inline-flex;font-size:12px}}
+.pair{display:flex;flex-wrap:wrap;gap:32px;margin-top:48px}
+.pair figure{flex:1 1 380px;min-width:0;margin:0}
+.pair img{width:100%;border-radius:14px;border:1px solid var(--line-strong)}
+.pair figcaption{margin:0 0 14px}
+.pair .y{background:#facc15}
+footer{border-top:1px solid var(--line)}
+footer .in{max-width:1160px;margin:0 auto;padding:40px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;font-size:14px;color:var(--muted)}
+</style>
+<div class="pg">
+
+<header>
+<div class="in">
+  <a href="{{ '/' | relative_url }}" style="display:flex;align-items:center"><img src="{{ '/img/logo-white.png' | relative_url }}" alt="AINNO" style="height:26px;width:auto"></a>
+  <nav aria-label="Pagrindinė navigacija">
+    <a class="l" href="#funkcijos">Funkcijos</a>
+    <a class="l" href="#saugumas">Saugumas</a>
+    <a class="l" href="#duk">DUK</a>
+    <a class="btn btn-primary" href="#demo">Gauti pasiūlymą</a>
+  </nav>
+</div>
+</header>
+
+<!-- 1. HERO -->
+<section class="hero">
+<div class="wrap">
+  <p class="eyebrow">PDF į Word</p>
+  <h1>PDF į Word <span class="hl">per kelias sekundes</span></h1>
+  <p class="lead">Paverskite PDF ir skenuotus dokumentus redaguojamais Word failais. Dokumentai lieka pas jus.</p>
+  <div class="ctas">
+    <a class="btn btn-primary" href="#demo">Gauti pasiūlymą</a>
+    <a class="btn btn-outline" href="#video">▶&nbsp; Kaip tai veikia</a>
+  </div>
+  <div class="shot hero-img"><picture>
+    <source media="(max-width: 767px)" type="image/webp" srcset="{{ '/img/pdf-i-word/hero-mobile.webp' | relative_url }}" width="860" height="956">
+    <img src="{{ '/img/pdf-i-word/hero-desktop.webp' | relative_url }}" width="1440" height="900" alt="Metinės ataskaitos PDF originalas ir pagal jį atkurtas redaguojamas Word dokumentas.">
+  </picture></div>
+</div>
+</section>
+
+<!-- 2. FEATURES -->
+<section id="funkcijos">
+<div class="wrap">
+  <p class="eyebrow">Funkcijos</p>
+  <h2>Greitai, tiksliai ir saugiai</h2>
+  <div class="grid">
+    <div class="card feat">
+      <svg viewBox="0 0 40 40" fill="none" stroke="#b794ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5h14l8 8v22H9z"/><path d="M23 5v8h8"/><path d="M14 25l4 4 8-9"/></svg>
+      <h3>Aukšta kokybė</h3>
+      <p>Lentelės, antraštės ir išdėstymas atkuriami pagal originalą.</p>
+    </div>
+    <div class="card feat">
+      <svg viewBox="0 0 40 40" fill="none" stroke="#b794ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 13V6h7M27 6h7v7M34 27v7h-7M13 34H6v-7"/><path d="M13 15h14M13 20h14M13 25h9"/></svg>
+      <h3>Skenuoti dokumentai</h3>
+      <p>Atpažįstamas lietuviškas tekstas, todėl nieko nereikia perrašinėti.</p>
+    </div>
+    <div class="card feat hot">
+      <svg viewBox="0 0 40 40" fill="none" stroke="#b794ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="18" width="24" height="16" rx="3"/><path d="M13 18v-5a7 7 0 0114 0v5"/><path d="M20 25v3"/></svg>
+      <h3>Maksimalus saugumas</h3>
+      <p>Veikia jūsų kompiuteryje ar vietiniame tinkle, be interneto.</p>
+    </div>
+    <div class="card feat">
+      <svg viewBox="0 0 40 40" fill="none" stroke="#b794ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="15" cy="13" r="5"/><path d="M5 33c0-6 4.500-10 10-10s10 4 10 10"/><circle cx="28" cy="14" r="4"/><path d="M28 22c4 0 7 3.500 7 8"/></svg>
+      <h3>Viena licencija organizacijai</h3>
+      <p>Neribotas naudotojų skaičius už fiksuotą mėnesinį mokestį.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- 3. HOW IT WORKS: one short demo video with voiceover -->
+<section id="video" class="alt">
+<div class="wrap">
+  <p class="eyebrow">Kaip tai veikia</p>
+  <h2>Įkelkite PDF ir <span class="hl">iškart gaukite Word</span></h2>
+  <p class="lead" style="margin-top:20px;font-size:17px">Vienas ar keli dokumentai paverčiami per kelias sekundes.</p>
+  <div class="frame" style="margin-top:48px">
+    <div class="bar"><span></span><span></span><span></span><em>pdf-i-word.local</em></div>
+    <video controls playsinline preload="metadata" width="1920" height="1200" poster="{{ '/vdo/pdf-i-word/demo-pdf-i-word-poster.jpg' | relative_url }}"
+           aria-label="Vaizdo įrašas su įgarsinimu: keli PDF dokumentai nutempiami į programą, paverčiami Word failais, o rezultatas parodomas šalia originalo ir redaguojamas.">
+      <source src="{{ '/vdo/pdf-i-word/demo-pdf-i-word.mp4' | relative_url }}" type="video/mp4">
+      <source src="{{ '/vdo/pdf-i-word/demo-pdf-i-word.webm' | relative_url }}" type="video/webm">
+      <track kind="captions" src="{{ '/vdo/pdf-i-word/demo-pdf-i-word.lt.vtt' | relative_url }}" srclang="lt" label="Lietuvių" default>
+    </video>
+  </div>
+</div>
+</section>
+
+<!-- 4. RESULT + SECURITY -->
+<section>
+<div class="wrap">
+  <p class="eyebrow">Rezultatas</p>
+  <h2>Atrodo kaip originalas, <span class="hl">redaguojamas kaip Word</span></h2>
+  <div class="pair">
+    <figure><figcaption><span class="badge"><i class="y"></i>Originalas PDF</span></figcaption><img src="{{ '/img/pdf-i-word/originalas.webp' | relative_url }}" width="1126" height="1122" loading="lazy" alt="PDF originalas: metinė veiklos ataskaita su logotipu, antraštėmis ir lentele."></figure>
+    <figure><figcaption><span class="badge"><i></i>Word failas</span></figcaption><img src="{{ '/img/pdf-i-word/word.webp' | relative_url }}" width="1126" height="1122" loading="lazy" alt="Ta pati ataskaita, atkurta Word programoje: logotipas, antraštės ir lentelė lieka savo vietose."></figure>
+  </div>
+</div>
+</section>
+
+<section id="saugumas" class="alt">
+<div class="wrap">
+  <div class="split">
+    <div>
+      <p class="eyebrow">Saugumas</p>
+      <h2>Jūsų failai <span class="hl">niekur nesiunčiami</span></h2>
+    </div>
+    <div class="card" style="padding:32px">
+      <ul class="checks" style="margin:0">
+        <li><span><b>Veikia pas jus</b> – kompiuteryje ar vietiniame tinkle.</span></li>
+        <li><span><b>Nereikia nei debesies, nei interneto.</b></span></li>
+        <li><span><b>Dokumentai nesaugomi diske.</b></span></li>
+      </ul>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- 5. OFFER (anchor stays #demo) -->
+<section id="demo">
+<div class="wrap">
+  <div class="split" style="align-items:flex-start">
+    <div>
+      <p class="eyebrow">Pasiūlymas</p>
+      <h2 style="font-size:clamp(34px,4.6vw,56px);line-height:1.08">Gaukite <span class="hl">individualų pasiūlymą</span></h2>
+      <p class="lead" style="margin-top:20px;font-size:17px">Nuotoliu parodysime, kaip programa veikia, ir pateiksime pasiūlymą jūsų organizacijai. Atsakysime per 24 valandas.</p>
+      <ul class="checks">
+        <li><span>Demonstracija nuotoliu</span></li>
+        <li><span>Individualus pasiūlymas jūsų organizacijai</span></li>
+        <li><span>Viena licencija organizacijai, neribotas naudotojų skaičius</span></li>
+      </ul>
+    </div>
+    <form class="card" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="{{ site.data.contact.web3forms_access_key }}">
+      <input type="hidden" name="subject" value="PDF Į WORD UŽKLAUSA iš ainno.io">
+      <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
+      <div class="row">
+        <div><label for="d-name">Vardas</label><input id="d-name" name="name" type="text" required autocomplete="name"></div>
+        <div><label for="d-org">Organizacija</label><input id="d-org" name="organization" type="text" autocomplete="organization"></div>
+      </div>
+      <div class="row">
+        <div><label for="d-email">El. paštas</label><input id="d-email" name="email" type="email" required autocomplete="email" pattern="[^@\s]+@[^@\s]+\.[^@\s]{2,}"></div>
+        <div style="min-width:0">{% include landing/phone-field.html id="d-phone" label="Telefono numeris" %}</div></div>
+      <div class="row"><div><label for="d-msg">Kokius dokumentus konvertuojate?</label><textarea id="d-msg" name="message" rows="4" placeholder="Pvz.: skenuotos sutartys ir raštai, apie 200 dokumentų per mėnesį"></textarea></div></div>
+      <button class="btn btn-primary" type="submit" style="align-self:flex-start">Gauti pasiūlymą</button>
+      <p style="margin:0;font-size:13px;color:var(--muted)">Siųsdami užklausą sutinkate su <a href="{{ '/privacy/' | relative_url }}">privatumo politika</a>.</p>
+    </form>
+  </div>
+</div>
+</section>
+
+<!-- 6. FAQ -->
+<section id="duk" class="alt">
+<div class="wrap">
+  <p class="eyebrow">DUK</p>
+  <h2>Dažniausi klausimai</h2>
+  <div class="faq">
+    <details class="card"><summary>Kiek kainuoja?</summary><p>Taikomas fiksuotas mėnesinis licencijos mokestis visai organizacijai, naudotojų skaičius neribojamas. Kainą pateikiame individualiai.</p></details>
+    <details class="card"><summary>Ar dokumentai siunčiami į internetą?</summary><p>Ne. Viskas vyksta jūsų kompiuteryje ar vietiniame tinkle.</p></details>
+    <details class="card"><summary>Ar tinka skenuoti dokumentai?</summary><p>Taip. Rezultatas priklauso nuo skenavimo kokybės, todėl svarbius dokumentus palyginkite su originalu.</p></details>
+  </div>
+</div>
+</section>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://ainno.io/pdf-i-word/#webpage",
+   "url": "https://ainno.io/pdf-i-word/",
+   "name": "PDF į Word: saugus dokumentų konvertavimas – AINNO",
+   "description": "Paverskite PDF ir skenuotus dokumentus redaguojamais Word failais per kelias sekundes. Programa veikia jūsų kompiuteryje ar vietiniame tinkle, be interneto.",
+   "inLanguage": "lt",
+   "isPartOf": {
+    "@id": "https://ainno.io/#website"
+   },
+   "primaryImageOfPage": "https://ainno.io/img/pdf-i-word/og-lt.jpg",
+   "breadcrumb": {
+    "@id": "https://ainno.io/pdf-i-word/#breadcrumb"
+   },
+   "about": {
+    "@id": "https://ainno.io/pdf-i-word/#software"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://ainno.io/pdf-i-word/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Pagrindinis",
+     "item": "https://ainno.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "PDF į Word",
+     "item": "https://ainno.io/pdf-i-word/"
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://ainno.io/pdf-i-word/#software",
+   "name": "PDF į Word",
+   "url": "https://ainno.io/pdf-i-word/",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Linux (Docker)",
+   "description": "Paverskite PDF ir skenuotus dokumentus redaguojamais Word failais per kelias sekundes. Programa veikia jūsų kompiuteryje ar vietiniame tinkle, be interneto.",
+   "image": "https://ainno.io/img/pdf-i-word/og-lt.jpg",
+   "inLanguage": "lt",
+   "featureList": [
+    "Aukšta kokybė",
+    "Skenuoti dokumentai",
+    "Maksimalus saugumas",
+    "Viena licencija organizacijai"
+   ],
+   "publisher": {
+    "@id": "https://ainno.io/#organization"
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://ainno.io/pdf-i-word/#video",
+   "name": "PDF į Word – kaip tai veikia",
+   "description": "Keli PDF dokumentai nutempiami į programą ir per kelias sekundes paverčiami redaguojamais Word failais.",
+   "thumbnailUrl": "https://ainno.io/vdo/pdf-i-word/demo-pdf-i-word-poster.jpg",
+   "uploadDate": "2026-12-29",
+   "duration": "PT18S",
+   "contentUrl": "https://ainno.io/vdo/pdf-i-word/demo-pdf-i-word.mp4",
+   "inLanguage": "lt",
+   "publisher": {
+    "@id": "https://ainno.io/#organization"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://ainno.io/pdf-i-word/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Kiek kainuoja?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Taikomas fiksuotas mėnesinis licencijos mokestis visai organizacijai, naudotojų skaičius neribojamas. Kainą pateikiame individualiai."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ar dokumentai siunčiami į internetą?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ne. Viskas vyksta jūsų kompiuteryje ar vietiniame tinkle."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ar tinka skenuoti dokumentai?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Taip. Rezultatas priklauso nuo skenavimo kokybės, todėl svarbius dokumentus palyginkite su originalu."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+{% include landing/footer.html %}
+</div>
